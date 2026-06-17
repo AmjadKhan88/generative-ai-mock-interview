@@ -32,7 +32,7 @@ function getGeminiClient() {
  * Returns a Gemini generative model instance.
  * @param {string} modelName - The model to use (default: gemini-1.5-flash)
  */
-export function getGeminiModel(modelName = "gemini-1.5-flash") {
+export function getGeminiModel(modelName = "gemini-2.5-flash") {
   const client = getGeminiClient();
   return client.getGenerativeModel({ model: modelName });
 }
@@ -43,7 +43,7 @@ export function getGeminiModel(modelName = "gemini-1.5-flash") {
  * @param {string} [modelName] - Optional model override
  * @returns {Promise<string>} The generated text
  */
-export async function generateContent(prompt, modelName = "gemini-1.5-flash") {
+export async function generateContent(prompt, modelName = "gemini-2.5-flash") {
   const model = getGeminiModel(modelName);
   const result = await model.generateContent(prompt);
   const response = result.response;

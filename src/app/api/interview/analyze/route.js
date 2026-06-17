@@ -45,7 +45,7 @@ export async function POST(request) {
   } catch (error) {
     console.error('[/api/interview/analyze]', error);
     return Response.json(
-      { error: 'Failed to analyze answer. Please try again.' },
+      { error: error.message || 'Failed to analyze answer. Please try again.' },
       { status: 500 }
     );
   }

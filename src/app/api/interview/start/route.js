@@ -26,7 +26,7 @@ export async function POST(request) {
   } catch (error) {
     console.error('[/api/interview/start]', error);
     return Response.json(
-      { error: 'Failed to generate first question. Please try again.' },
+      { error: error.message || 'Failed to generate first question. Please try again.' },
       { status: 500 }
     );
   }

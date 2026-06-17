@@ -32,7 +32,7 @@ export async function POST(request) {
   } catch (error) {
     console.error('[/api/interview/next]', error);
     return Response.json(
-      { error: 'Failed to generate next question. Please try again.' },
+      { error: error.message || 'Failed to generate next question. Please try again.' },
       { status: 500 }
     );
   }
