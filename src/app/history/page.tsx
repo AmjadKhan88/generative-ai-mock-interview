@@ -71,10 +71,11 @@ export default function HistoryPage() {
   }, [user, loading]);
 
   const fetchHistory = async () => {
+    if (!user) return;
     setIsFetching(true);
     try {
       const res = await fetch('/api/interview/history', {
-        headers: { 'x-user-id': user!.uid },
+        headers: { 'x-user-id': user.uid },
       });
       const data = await res.json();
       if (!res.ok) throw new Error(data.error);
