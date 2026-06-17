@@ -291,8 +291,8 @@ npx vercel --prod
 
 ## 📄 License
 
-MIT License — feel free to use this project for your portfolio or internship.
+MIT License — feel free to ask for permission to use this in your workspace or portfolio.
 
 ---
 
-Built with ❤️ for **Internee.pk** · Powered by **Google Gemini AI**
+Built with Amjad for **Internee.pk** · 
